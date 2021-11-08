@@ -5,6 +5,10 @@
 ## Table of content <!-- omit in toc -->
 - [8/11/21](#81121)
   - [Introduction && Assignment](#introduction--assignment)
+- [9/11/21](#91121)
+- [10/11/21](#101121)
+- [11/11/21](#111121)
+- [12/11/21](#121121)
 
 # 8/11/21
 
@@ -15,3 +19,9 @@ For that he asked us to make three assignments.
    1. **code your own SVG.**
    2. **Style your own SVG.**
    3. **Think about what you want to create with your own dataset and sketch it.** 
+
+
+# 9/11/21
+# 10/11/21
+# 11/11/21
+# 12/11/21
