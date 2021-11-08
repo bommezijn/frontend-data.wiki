@@ -24,6 +24,7 @@ For that he asked us to make three assignments.
    2. **Style your own SVG.**
    3. **Think about what you want to create with your own dataset and sketch it.** 
 
+As per recommendation of the guy from frontmen I set the app up as a react application but with all the extra's from next.js. I will later add a page or a section why I am using next.js above react.s
 
 # 9/11/21
 # 10/11/21
