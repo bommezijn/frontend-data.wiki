@@ -5,6 +5,7 @@
 ## Table of content <!-- omit in toc -->
 - [8/11/21](#81121)
   - [Introduction && Assignment](#introduction--assignment)
+    - [SVG understanding](#svg-understanding)
 - [9/11/21](#91121)
 - [10/11/21](#101121)
 - [11/11/21](#111121)
@@ -24,7 +25,13 @@ For that he asked us to make three assignments.
    2. **Style your own SVG.**
    3. **Think about what you want to create with your own dataset and sketch it.** 
 
-As per recommendation of the guy from frontmen I set the app up as a react application but with all the extra's from next.js. I will later add a page or a section why I am using next.js above react.s
+As per recommendation of the guy from frontmen I set the app up as a react application but with all the extra's from next.js. I will later add a page or a section why I am using next.js above react.
+
+### SVG understanding
+After the class I started setting up the project to continue the assignment of making an SVG, playing around with it and creating an animation with it. The first thing I created was a face from a game called Minecraft. It is a WIP.
+
+<img width="326" alt="CleanShot 2021-11-08 at 13 16 44@2x" src="https://user-images.githubusercontent.com/13199349/140740599-4f647f47-4315-41a5-9069-2777432fcc60.png">
+
 
 # 9/11/21
 # 10/11/21
