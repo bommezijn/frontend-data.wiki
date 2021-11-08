@@ -1,10 +1,17 @@
-# The journey through data visualisation
+# The journey through data visualisation <!-- omit in toc -->
 
-<img align="right" src="https://media4.giphy.com/media/U7gTVK2ch30xsUskCL/giphy.gif?cid=ecf05e47kvxre5772wwvqihkuk57ggqn645v8rgybsjnni9g&rid=giphy.gif&ct=g">
+<img align="right" src="https://media4.giphy.com/media/U7gTVK2ch30xsUskCL/giphy.gif?cid=ecf05e47kvxre5772wwvqihkuk57ggqn645v8rgybsjnni9g&rid=giphy.gif&ct=g" width="50%">
 
+## Table of content <!-- omit in toc -->
+- [8/11/21](#81121)
+  - [Introduction && Assignment](#introduction--assignment)
 
-## Table of content
+# 8/11/21
 
-1. [something](https://github.com/bommezijn/frontend-data/wiki/999)
-2. [smonthing data](https://github.com/bommezijn/frontend-data/wiki/999)
-3. [Journal](https://github.com/bommezijn/frontend-data/wiki/999)
+## Introduction && Assignment
+The day started with an introduction to the course about D3.js and what it actually manipulates, SVG. And for that reason Vincent gave a talk about SVG, what it is, what the benefits are, and that we should have some basic understanding of it.
+
+For that he asked us to make three assignments.
+   1. **code your own SVG.**
+   2. **Style your own SVG.**
+   3. **Think about what you want to create with your own dataset and sketch it.** 
