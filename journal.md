@@ -34,6 +34,8 @@ After the class I started setting up the project to continue the assignment of m
 
 
 # 9/11/21
+
+Today before I started working with the actual content of the course, I was playing around with nextjs / react/ static external data and rendering it on a page. eventually I got it working with all the linting and extra fixings to render external images. see [91aa03f]([91aa03f469c0cb63fffa5a32ea50a338d1c85f6b](https://github.com/bommezijn/frontend-data/commit/91aa03f469c0cb63fffa5a32ea50a338d1c85f6b))
 # 10/11/21
 # 11/11/21
 # 12/11/21
