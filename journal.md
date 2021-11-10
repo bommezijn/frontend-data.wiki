@@ -63,6 +63,16 @@ I began to grasp the concept of how D3 works, I have to approach it like just re
 
 
 # 10/11/21
+
+Vandaag heeb ik twee lessen gevolgd, een basis van scales en het maken van de grafieken en vervolgens ook een les van suwi over build tools, specifiek gezien webpack. beide waren in mijn opinie erg waardevol ondanks dat ik er bijvoorbeeld over heb gelezen.
+
+De build tools les was voor mij vooral van waarde omdat weebpack altijd een grote rots was.
+
+Uiteindelijk aan het einde van de dag heb ik ook na wat debuggen eigen data in de bar chart kunnen tekenen. mijn vervolg stap hierop zal dus de restante elementen genereren zoals X en Y axis, titels, een legenda, scales toepassen zodat de rectangles een waarde weergeven en dan staat de basis.
+
+Mijn vervolg stap daarop zou dan het interactief maken van deze data en verdere visualisaties experimenteren.
+
+Als extra zou ik willen kijken hoe ik de les van Suwi kan implementeren in de statische variant en in mijn react variant.
 # 11/11/21
 # 12/11/21
 
