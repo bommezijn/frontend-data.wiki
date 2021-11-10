@@ -7,6 +7,8 @@
   - [Introduction && Assignment](#introduction--assignment)
     - [SVG understanding](#svg-understanding)
 - [9/11/21](#91121)
+  - [Experimenting with D3 and SVG.](#experimenting-with-d3-and-svg)
+    - [What I learned](#what-i-learned)
 - [10/11/21](#101121)
 - [11/11/21](#111121)
 - [12/11/21](#121121)
@@ -36,6 +38,30 @@ After the class I started setting up the project to continue the assignment of m
 # 9/11/21
 
 Today before I started working with the actual content of the course, I was playing around with nextjs / react/ static external data and rendering it on a page. eventually I got it working with all the linting and extra fixings to render external images. see [91aa03f]([91aa03f469c0cb63fffa5a32ea50a338d1c85f6b](https://github.com/bommezijn/frontend-data/commit/91aa03f469c0cb63fffa5a32ea50a338d1c85f6b))
+
+## Experimenting with D3 and SVG.
+With the tutorial from [Samuel Gratzl](https://github.com/sgratzl/) I started my journey with D3.js. I first started the basic stuff such as document selection, adding styling, and elements.
+
+<img align="right" width="306" alt="CleanShot 2021-11-10 at 09 38 38@2x" src="https://user-images.githubusercontent.com/13199349/141078970-740a314b-479d-4d7d-885f-26c3cad50c04.png">
+
+```JS
+  for (let index = 0; index < 3; index++) {
+    let coords = Math.round(Math.random()*100)
+    svg.append('circle')
+      .attr("r", 10)
+      .attr("cx", 100)
+      .attr("cy", coords)
+      .style("stroke-width", 2)
+      .style("stroke", "black")
+      .style("fill", '#ffcc00')
+}
+``` 
+
+### What I learned
+I began to grasp the concept of how D3 works, I have to approach it like just regular old DOM manipulation but with some cute syntax and add individual attributes.
+
+
+
 # 10/11/21
 # 11/11/21
 # 12/11/21
