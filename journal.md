@@ -49,7 +49,7 @@ With the tutorial from [Samuel Gratzl](https://github.com/sgratzl/) I started my
     let coords = Math.round(Math.random()*100)
     svg.append('circle')
       .attr("r", 10)
-      .attr("cx", 100)
+      .attr("cx", coords*2)
       .attr("cy", coords)
       .style("stroke-width", 2)
       .style("stroke", "black")
