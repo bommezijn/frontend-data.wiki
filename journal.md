@@ -11,6 +11,7 @@
     - [What I learned](#what-i-learned)
 - [10/11/21](#101121)
 - [11/11/21](#111121)
+    - [Home](#home)
 - [12/11/21](#121121)
 - [13/11/21](#131121)
 - [14/11/21](#141121)
@@ -74,6 +75,45 @@ Mijn vervolg stap daarop zou dan het interactief maken van deze data en verdere 
 
 Als extra zou ik willen kijken hoe ik de les van Suwi kan implementeren in de statische variant en in mijn react variant.
 # 11/11/21
+Today I had a horrible morning which kind of slapped me in the face to do not much. I helped Kiara debugging the weird things that are happening when she is rewriting her code from vizhub to a local instance...
+
+The issue? The way the SVG is created, the variables use a defined height and width from an SVG that is made in the HTML rather being created with d3.js. after that I was like "Ugh never again".
+
+Besides the hellish debugging I refactored my code in separate functions that each do a part in the SVG.
+
+### Home
+I decided to continue further at home, truth be told, I started in the evening, went through the documentation and started refactoring code as I learned the library more. my code is now async'ed, shortened, commented (like a spaghetti ball) but it is 100% understood.
+
+Short code 1 - reusability 0.
+
+```JS
+(async () => {
+  d3.select('body')
+    .append('svg')
+    .attr('height', '80vh')
+    .attr('width', '100%')
+    .style('border', '1px solid black')
+    .append('g')
+    .attr('transform', 'translate(20, 20)')
+    .selectAll('rect')
+    .data(await retrieveData())
+    .join(
+      (enter) => {
+        const rectangle = enter.append('rect')
+          .attr('x', 0)
+          rectangle.append('title')
+        return rectangle
+      }
+    )
+    .attr('height', dimensions.barHeight)
+    .attr('width', d => d.rating * 5)
+    .attr('y', (d,i) => i*(dimensions.barHeight+5))
+    .attr('class', 'bars')
+    .select('title').text(d => d.rating)
+})();
+```
+
+
 # 12/11/21
 
 # 13/11/21
