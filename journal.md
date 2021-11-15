@@ -130,6 +130,14 @@ After redoing all the code for a basic bar chart I also started experimenting wi
 ```
 <img width="668" alt="CleanShot 2021-11-15 at 16 39 57@2x" src="https://user-images.githubusercontent.com/13199349/141810574-5e580bc8-c873-4d24-9c77-d4d017c6fc90.png">
 
+After some incredibly dirty editing and googling I found out how to create the Y axis with names and center the ticks with the bar.
+The issue I had first is using the right scale. Instead of `scaleOrdinal() or scaleLinear()` for labels with names I have to use `scaleBand()`. This creates an SVG with all names staggered ontop of eachother, instead of on two positions.
+
+After that I had a stabbing pain in the heart from the positioning of the ticks in comparison to the bars.
+<img width="771" alt="CleanShot 2021-11-15 at 18 29 32@2x" src="https://user-images.githubusercontent.com/13199349/141827169-23b82dd7-9312-419d-b7cb-b6b882a934fc.png">
+
+As you might know, this does look like shit :poop:. But with some manual labor I can center the label with the bar. But this is bad practice.
+<img width="783" alt="CleanShot 2021-11-15 at 18 30 09@2x" src="https://user-images.githubusercontent.com/13199349/141827347-1422b0e0-2dfe-4cd3-8bb5-97783cfd9b0a.png">
 
 # 16/11/21
 # 17/11/21
