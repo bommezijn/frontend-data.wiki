@@ -13,10 +13,10 @@
 - [11/11/21](#111121)
     - [Home](#home)
 - [12/11/21](#121121)
-- [13/11/21](#131121)
-- [14/11/21](#141121)
 - [15/11/21](#151121)
 - [16/11/21](#161121)
+- [17/11/21](#171121)
+- [18/11/21](#181121)
 
 # 8/11/21
 
@@ -116,7 +116,12 @@ Short code 1 - reusability 0.
 
 # 12/11/21
 
-# 13/11/21
-# 14/11/21
 # 15/11/21
+I Was playing around with scales and wanting it to be correctly formed. after f****** around I decided to restart.
+
+Commit before I restarted:
+1c40124
+
 # 16/11/21
+# 17/11/21
+# 18/11/21
