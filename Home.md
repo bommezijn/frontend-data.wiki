@@ -5,6 +5,5 @@ Here you will read my process through the seminar for frontend-data and how I st
 
 ## Table of content
 
-1. [something](https://github.com/bommezijn/frontend-data/wiki/999)
-2. [smonthing data](https://github.com/bommezijn/frontend-data/wiki/999)
-3. [Journal](https://github.com/bommezijn/frontend-data/wiki/999)
+1. [D3js](https://github.com/bommezijn/frontend-data/wiki/d3js)
+2. [Journal](https://github.com/bommezijn/frontend-data/wiki/journal)
