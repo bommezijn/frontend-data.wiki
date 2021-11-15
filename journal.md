@@ -122,6 +122,15 @@ I Was playing around with scales and wanting it to be correctly formed. after f*
 Commit before I restarted:
 [1c40124](https://github.com/bommezijn/frontend-data/commit/1c40124aa3a133c7a23558eaba41b29c98872347)
 
+After redoing all the code for a basic bar chart I also started experimenting with colour and the scales. I got a normal looking scale except it isnt't correct with the values yet. but the colouring was interesting...
+```JS
+//The following code resulted in a christmas looking graph..
+  const cscale = d3.scaleOrdinal().domain(d3.extent(await dataset, d=> d.rating)).range(['green', 'red']);
+
+```
+<img width="668" alt="CleanShot 2021-11-15 at 16 39 57@2x" src="https://user-images.githubusercontent.com/13199349/141810574-5e580bc8-c873-4d24-9c77-d4d017c6fc90.png">
+
+
 # 16/11/21
 # 17/11/21
 # 18/11/21
