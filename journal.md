@@ -120,7 +120,7 @@ Short code 1 - reusability 0.
 I Was playing around with scales and wanting it to be correctly formed. after f****** around I decided to restart.
 
 Commit before I restarted:
-1c40124
+[1c40124](https://github.com/bommezijn/frontend-data/commit/1c40124aa3a133c7a23558eaba41b29c98872347)
 
 # 16/11/21
 # 17/11/21
